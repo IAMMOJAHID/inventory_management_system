@@ -22,6 +22,20 @@ A modern, full-stack inventory management application with a beautiful UI, compr
 - **Low Stock Highlighting**: Visual indicators for items below threshold
 - **Responsive Design**: Works seamlessly on desktop, tablet, and mobile devices
 
+## 📸 Screenshots
+
+### Dashboard Analytics
+![Dashboard Analytics](images/1.png)
+
+### Inventory Management
+![Inventory Management](images/2.png)
+
+### Add Item UI
+![Add Item UI](images/3.png)
+
+### Alerts Dashboard
+![Alerts Dashboard](images/4.png)
+
 ## 🚀 Getting Started
 
 ### Prerequisites
